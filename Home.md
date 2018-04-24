@@ -2,7 +2,8 @@ Welcome to the NPY-to-PNG wiki!
 
 What it does:
 It extracts and converts the datasets contained in .npy files to .png format. 
-You can find googles .npy dataset for Google Doodle here:
+You can find googles .npy dataset for Google Doodle here [Google Doodle Dataset]
+
 
 Why do this?:
 Many people (like me) don't use Python for neural networks but prefer other languages. 
