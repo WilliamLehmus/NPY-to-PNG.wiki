@@ -2,7 +2,7 @@ Welcome to the NPY-to-PNG wiki!
 
 What it does:
 It extracts and converts the datasets contained in .npy files to .png format. 
-You can find googles .npy dataset for Google Doodle here [Google Doodle Dataset]
+You can find googles .npy dataset for Google Doodle here [Google Doodle Dataset](https://console.cloud.google.com/storage/browser/quickdraw_dataset/full/numpy_bitmap?pli=1)
 
 
 Why do this?:
